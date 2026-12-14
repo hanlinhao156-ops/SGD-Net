@@ -1,0 +1,3 @@
+root: data/Real3D-AD-PCD
+output: runs/real3d
+categories: [airplane, car, candybar, chicken, diamond, duck, fish, gemstone, seahorse, shell, starfish, toffees]

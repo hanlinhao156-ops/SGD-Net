@@ -1,0 +1,9 @@
+root: data/Anomaly-ShapeNet/pcd
+output: runs/cap0
+categories: [cap0]
+teacher_epochs: 2
+student_epochs: 2
+warmup: 1
+workers: 0
+batch: 4
+micro_batch: 2
